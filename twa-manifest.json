@@ -1,0 +1,42 @@
+{
+  "packageId": "io.github.cognacdieter.levelcoach",
+  "host": "cognacdieter.github.io",
+  "name": "LevelCoach",
+  "launcherName": "LevelCoach",
+  "display": "standalone",
+  "themeColor": "#0A0B0D",
+  "themeColorDark": "#000000",
+  "navigationColor": "#0A0B0D",
+  "navigationColorDark": "#0A0B0D",
+  "navigationDividerColor": "#0A0B0D",
+  "navigationDividerColorDark": "#0A0B0D",
+  "backgroundColor": "#0A0B0D",
+  "enableNotifications": false,
+  "startUrl": "/eFcoach/",
+  "iconUrl": "http://127.0.0.1:8765/icon-512.png",
+  "maskableIconUrl": "http://127.0.0.1:8765/icon-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./levelcoach.keystore",
+    "alias": "levelcoach"
+  },
+  "appVersionName": "1",
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "minSdkVersion": 24,
+  "orientation": "default",
+  "fingerprints": [],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": [],
+  "displayOverride": [],
+  "appVersion": "1"
+}
