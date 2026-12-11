@@ -6,6 +6,8 @@ on:
   push:
     branches: [apk]
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -26,3 +28,9 @@ jobs:
           name: levelcoach-unsigned
           path: app/build/outputs/apk/release/*.apk
           retention-days: 30
+      - name: Unsignierte APK auf Branch apk-out ablegen (zum Signieren ausserhalb)
+        run: |
+          mkdir -p /tmp/out && cp app/build/outputs/apk/release/*.apk /tmp/out/levelcoach-unsigned.apk
+          cd /tmp/out && git init -q -b apk-out && git add . 
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "APK-Bau ${{ github.sha }}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" apk-out
